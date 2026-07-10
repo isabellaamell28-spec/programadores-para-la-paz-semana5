@@ -1,0 +1,3 @@
+La ruta POST /reporte permite recibir información enviada por el usuario desde una aplicación o formulario. Esta ruta toma el mensaje enviado y responde confirmando que el reporte fue recibido.
+
+En una aplicación comunitaria podría servir para enviar reportes, alertas, solicitudes o mensajes importantes de manera organizada entre las personas de la comunidad.
